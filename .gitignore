@@ -1,0 +1,9 @@
+/server/vendor/
+/server/node_modules/
+/server/.env
+/server/.env.*
+!/server/.env.example
+/server/storage/*.key
+/server/bootstrap/cache/*.php
+/client/node_modules/
+/client/dist/
